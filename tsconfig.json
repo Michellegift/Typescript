@@ -1,0 +1,12 @@
+// compliletrOptions": {
+//"noFallthroughCasesInSwitch": true,
+//noPropertyAccessFromIndexSignature: true,
+//Recommended options
+"strict": true,
+"jsx": "react-jsx",
+"verbatimModuleSyntax": true,
+"isolatedModules": true,
+"noUncheckedIndexedAccess": true,
+"moduleDetection": "force",
+"skipLibCheck": true,
+}
